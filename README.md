@@ -1,3 +1,6 @@
+<img width="301" height="312" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" />
+
+
 # `[ threefive ]` 
 *   __Decodes SCTE-35__ from MPEGTS✔ Base64✔ Bytes✔ DASH✔ Hex✔ HLS✔ Integer✔ JSON✔ XML✔ XML+Binary✔  
 *   __Encodes SCTE-35__ to   MPEGTS✔ Base64✔ Bytes✔ Hex✔ Integer✔ JSON ✔ XML✔  XML+Binary✔
