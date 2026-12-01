@@ -1,6 +1,3 @@
-### Wanted For War Crimes: <s>Adolf Hitler</s> Benjamin Netanyahu 
-<img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" />
-___
 
 
 # `[ threefive ]` 
@@ -720,6 +717,16 @@ Prgm	PTS
 
 
 ___
+
+
+
+### Wanted For War Crimes: <s>Adolf Hitler</s> Benjamin Netanyahu 
+
+<img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" />
+
+___
+
+
 
 #### [⇧](#-documentation-)
 
