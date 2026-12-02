@@ -4,12 +4,15 @@
 *   __Decodes SCTE-35__ from MPEGTS✔ Base64✔ Bytes✔ DASH✔ Hex✔ HLS✔ Integer✔ JSON✔ XML✔ XML+Binary✔  
 *   __Encodes SCTE-35__ to   MPEGTS✔ Base64✔ Bytes✔ Hex✔ Integer✔ JSON ✔ XML✔  XML+Binary✔
 
+* threefive is __the only SCTE-35 parser__ that parses MPEGTS stream types __0x86__ (scte-35),__0x06__ (bin data) and __0x15 (ID3)__ 
+
 __***__ _if you need to encode SCTE-35 to HLS, use [x9k3](https://github.com/supeerkabuki/x9k3)._  
 ___
 
 
 ## `[ Heads Up! ]`
 
+* __12/02/2026__ Did I tell y'all __threefive__ now auto detects and parses __ID3__ streams in __MPEGTS__?
   
 * __11/27/2026__ "Update on the threefive __versioning__ system" __OR__ "I am one of a million."
 	* I did some research last night, and it __turns out I am not the first person to have this idea__, a lot of people have been doing this for years, __they have a spec and a website and everything__. It's called __Cal-versioning__ (_or something like that_). I am now on the __Cal-Versioning__(_or something like that_) bandwagon. 
