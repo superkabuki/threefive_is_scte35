@@ -1,7 +1,11 @@
 
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "threefive"
-version = "2026.11.25"
+version = "2026.12.03"
 authors = [
   { name="AdrianofDoom", email="spam@iodisco.com" },
 ]
