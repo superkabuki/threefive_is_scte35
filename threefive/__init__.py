@@ -2,6 +2,7 @@
 threefive.__init__.py
 """
 
+from .amod import mk_pts
 from .version import version
 
 __version__ = version
