@@ -9,6 +9,7 @@ from .new_reader import reader
 from .packetdata import PacketData
 from .streamtypes import streamtype_map
 from .stuff import ERR, print2
+from .amod import mk_pts
 
 
 def show_cue(cue):
@@ -539,7 +540,7 @@ class Stream(Based):
             payload = self._parse_payload(pkt)
             # if len(payload) > 13:
             if payload[7] & 0x80:  # pts flag
-                pts = self.mk_pts(payload)
+                pts = mk_pts(payload)
                 prgm = self.pid2prgm(pid)
                 self.maps.prgm_pts[prgm] = pts
                 if prgm not in self.start:
