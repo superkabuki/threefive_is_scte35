@@ -11,7 +11,7 @@ ___
 
 
 ## `[ Heads Up! ]`
-
+* __12/03/2026__ Going for the __speedup with  C extensions__. __PTS__ calculation is now __done in C__. 
 * __12/02/2026__ Did I tell y'all __threefive__ now auto detects and parses __ID3__ streams in __MPEGTS__?
   
 * __11/27/2026__ "Update on the threefive __versioning__ system" __OR__ "I am one of a million."
