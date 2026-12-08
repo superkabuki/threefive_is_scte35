@@ -1,4 +1,5 @@
 > In the last five years, Israel has killed over 89,000 civilians in Gaza. Less than 1,000 Israeli civilians have been killed in the same period. Israel is the bad guy.
+> I'm not antisemitic,I'm anti-killing people.
 
 # `[ threefive ]` 
 *   __Decodes SCTE-35__ from MPEGTS✔ Base64✔ Bytes✔ DASH✔ Hex✔ HLS✔ Integer✔ JSON✔ XML✔ XML+Binary✔  
