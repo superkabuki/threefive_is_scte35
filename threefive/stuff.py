@@ -215,7 +215,7 @@ def print2(gonzo=b""):
     if stderr.isatty():
         print(gonzo, file=stderr, flush=True)
         return
-    no_color = no_ESC(gonzo)
+    no_color = no_ESC(gonzo).strip()
     if "HTTP_USER_AGENT" in environ:
         no_color = no_color.lstrip("#")
         print(f'<script>alert("{no_color}")</script>')
