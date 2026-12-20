@@ -23,44 +23,40 @@ BLUE = "\033[36;1;1m"
 G = "\033[32;1;1m"
 B = "\033[7;1m"
 U = "\033[m"
-
+I = "\033[3m"
 
 HELP = f"""
- {BLUE}threefive{U} cli tool{U}
+threefive{U} cli tool{U}
 
- {BLUE} Default{U} The default action is to read a input and write a SCTE-35 output.{U}
+The default action is to read a input and write a SCTE-35 output.{U}
 
-    {BLUE}Inputs {U} mpegts, base64, hex, json,and xml, and xmlbin{U}.
+{BLUE}Inputs: {U} mpegts, base64, hex, HLS, int, json,and xml, and xmlbin{U}.
+{BLUE}Outputs:{U} base64, bytes, hex, int, json, xml, and xmlbin.{U}
+{BLUE}SCTE-35 can be read from {U} strings, files, stdin, DASH, HLS, http(s), multicast, SRT, and UDP.
 
-    {BLUE}Outputs{U} base64, bytes, hex, int, json, xml, and xmlbin.{U}
+ {U}{BLUE}Input   |  Output  | Example Command{U}
+ ----------------------------------------------------------------
+ {BLUE}mpegts  | base64 | {U}{I} threefive https://example.com/video.ts base64{NORM}
+ {BLUE}base64  | hex    | {U}{I} threefive '/DAWAAAAAAAAAP/wBQb+AKmKxwAACzuu2Q==' hex{NORM}
+ {BLUE}xmlbin  | int    | {U}{I} threefive < xmlbin.xml int{NORM}
+ {BLUE}xml     | json   | {U}{I} threefive < xml.xml{NORM}
+ {BLUE}mpegts  |  json   | {U}{I} threefive video.ts{NORM}
+ {BLUE}json    |  xml    | {U}{I} threefive < json.json  xml{NORM}
+ ----------------------------------------------------------------
 
-    {BLUE}SCTE-35 can be read from {U} strings, files, stdin, DASH, HLS,
-                http(s), multicast, SRT, and UDP.
+{BLUE} Parsing SCTE-35 from HLS: {NORM}
+{I} threefive https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8{NORM}
+{BLUE} run {NORM}{I} threefive hls help {NORM}{BLUE} to see all of the HLS options and features.
 
-     {U}{BLUE}Input     Output  Example Command{U}
+Additional Commands:
 
-     {BLUE}mpegts    base64 {U} threefive https://example.com/video.ts base64{NORM}
-     {BLUE}base64    hex    {U} threefive '/DAWAAAAAAAAAP/wBQb+AKmKxwAACzuu2Q==' hex{NORM}
-     {BLUE}xmlbin    int    {U} threefive < xmlbin.xml int{NORM}
-     {BLUE}xml       json   {U} threefive < xml.xml{NORM}
-     {BLUE}mpegts    json   {U} threefive video.ts{NORM}
-     {BLUE}json      xml    {U} threefive < json.json  xml{NORM}
-
-{BLUE} Additional Commands{U}
-
-    {U}{BLUE} Show MPEGTS iframes{NORM}  threefive iframes video.ts
-
-    {U}{NORM}{BLUE} Parse SCTE-35 from MPEGTS, copy the MPEGTS to stdout{NORM} threefive proxy video.ts
-
-    {U}{NORM}{BLUE} Print PTS from MPEGTS video{NORM} threefive pts video.ts
-
-    {U}{NORM}{BLUE} Create a SCTE-35 sidecar file{NORM} threefive sidecar video.ts
-
-    {U}{NORM}{BLUE} Probe MPEGTS video{NORM} threefive show video.ts
-
-    {U}{NORM}{BLUE} Show version{NORM} threefive version
-
-    {U}{NORM} {BLUE}Help{NORM} threefive help
+{U}{BLUE} Show MPEGTS iframes{NORM}{I} threefive iframes video.ts
+{U}{NORM}{BLUE} Print PTS from MPEGTS video{NORM}{I} threefive pts video.ts
+{U}{NORM}{BLUE} Create a SCTE-35 sidecar file{NORM}{I} threefive sidecar video.ts
+{U}{NORM}{BLUE} Probe MPEGTS video{NORM}{I} threefive show video.ts
+ {U}{NORM}{BLUE}Parse SCTE-35 and copy MPEGTS stream to stdout{NORM}{I} threefive proxy video.ts
+{U}{NORM}{BLUE} Show version{NORM}{I} threefive version
+{U}{NORM} {BLUE}Help{NORM}{I} threefive help
 
 """
 
@@ -465,12 +461,7 @@ def threefivecli():
     """
     threefivecli check all the maps
     and the call functions.
-    I have to do this because of
-    python's  packaging drama.
-
-    a toml file instead of python code,
-    yeah, that makes sense.
-
+   
     """
     dashdashhelp()
     chk_hls()
