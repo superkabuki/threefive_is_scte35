@@ -36,10 +36,23 @@ ___
 
 # `[ public relations ]`
 
+> I'm economist and I can say with absolute certainty socialism in the marketplace is unsustainable and has never worked anywhere.
+
+> International disputes should be settled with giant fighting robots. We can fight without killing people and we can stream it.
+
+> Canada controls 90% of the World's mustard seed supply, they must be stopped with giant fighting robots.
+
+> Time travel is a bad idea, people in the past are going to smell like ass. 
+
+> If you want a healthy well-adjusted AI, send it to a human therapist.
+
+> Build AI data centers in cold climates to cut cooling energy costs. North Dakota, Alaska.. we could just turn Canada into a data center.
+
+
+
 >  I am deep, deep like a [Super Karate Death Car](https://github.com/superkabuki/skdc) . I have layers. _~Adrian_
 
-
-*  
+ 
 
 ___
 
@@ -122,7 +135,7 @@ ___
 * [Make your __threefive__ script an executable with __cython__](cython.md) _threefive is compatible with all python tools_
 </samp>
 
-##  [Install]
+##  `[Install]`
 
 * Requires python3 v3.9 or higher.
 
@@ -134,14 +147,6 @@ python3 -mpip install threefive
 ```rebol
 pypy3 -mpip install threefive
 ```
-* __To add SRT support to threefive install srtfu__
-```py3
-python3 -m pip install srtfu
-```
-* __To add Automatic AES decryption (used to decrypted HLS to threefive install pyaes__
-```py3
-python3 -mpip install pyaes
-```
 
 * __From the git repo__
 
@@ -150,33 +155,13 @@ git clone https://github.com/superkabuki/scte35.git
 cd threefive
 make install
 ```
-* I've jazzed up the makefile to make it easier to install for different python  versions and pypy3,
-
-```rebol
-git clone https://github.com/superkabuki/threefive.git
-cd threefive
-``
-* `python3` is the default for `make install` 
-
-```
-make install
-```
-
-* setting py3 allows you to install for any type of python interpreter.
-
+* I've jazzed up the makefile to make it easier to install for different python  versions and pypy3.
+* Setting py3 allows you to install for any type of python interpreter.
 ```
 make install py3=pypy3
 ```
 * absolute paths can also be used.
 
-```
-make install py3=/home/a/pypy3/bin/pypy3
-```
-
-
-# works for any python in your path or use a full path if needed.
-
-```
 #### [⇧](#-documentation-)
 ___
 
@@ -245,6 +230,9 @@ threefive 1583008701074197245727019716796221242036302348025116111908569 xml
 ```sed
 threefive 0xfc301600000000000000fff00506fe00a98ac700000b3baed9 xmlbin
 ```
+### Wanted For War Crimes: <s>Adolf Hitler</s> Benjamin Netanyahu 
+
+<img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" />
 
 ### threefive cli and MPEGTS
 * threefive can parse MPEGTS from stdin, local files, HTTP(s), Multicast, SRT, and unicast UDP. 
