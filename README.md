@@ -11,8 +11,7 @@ ___
 
 ## `[ Heads Up! ]`
 *  __12/22/2026__ __Backpedaling about C extensions with threefive__.
-      * Just doing a handful of performance intensive methods improves performance, but not that much. I'd have to do the reads in C to get real gains, if I wanted to write threefive in C, I would have written it in C. __threefive is pretty damn fast already__, no need to add the complexity of a C extension 
-* __12/03/2026__ Going for the __speedup with  C extensions__. __PTS__ calculation is now __done in C__. 
+      * Just doing a handful of performance intensive methods __improves performance, but not that much__. I'd have to do the __reads in C to get real gains__, if I wanted to write threefive in C, I would have written it in C. __threefive is pretty damn fast already__, no need to add the complexity.
 * __12/02/2026__ Did I tell y'all __threefive__ now auto detects and parses __ID3__ streams in __MPEGTS__?
 * __11/25/2026__ I am changing the __version__ system used on threefive to Cal versioning(or something like that, I don't remember the exact name).
 	*   threefive versions will now be in the format __YYYY.MM.DD__ like __v2026.11.25__  for November 11th 2026.
@@ -20,7 +19,7 @@ ___
 ___
 # `[ version ]`
 
-## latest threefive version is v2026.11.25
+## latest threefive version is `2026.11.25`
 * pylint:  __9.82__/10.0
 * cyclomatic complexity: __2.04__
    __HLS Parser__ has been __SUPER tuned up__. Try it, you'll like it.
