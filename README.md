@@ -1,11 +1,3 @@
-`We'll be right back after this message`  
-
-# Israel is #1 in the World for killing children and civilians. 
-Don't trust me, look it up yourself at [Unicef](https://www.unicefusa.org/stories/more-50000-children-killed-or-injured-gaza&ved=2ahUKEwi48tmDgumYAxXyVTABHTaDJn0QFnoECC0QAQ&usg=AOvVaw3FQsFCOjxY5fwbBl5M2bLn) or [The United Nations](https://www.ochaopt.org/data/casualties) or [PBS](https://www.pbs.org/newshour/world/palestinian-death-toll-in-gaza-tops-73000-officials-say-as-israel-strikes-despite-ceasefire) or [The Associated Press](https://apnews.com/article/israel-gaza-iran-israel-yemen-september-27-2026-96b100178557a28f51e2ad4f74539699) or [Amnesty International](https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territory/report-israel-and-the-occupied-palestinian-territory/).
-
-`Now back to the show`
-
-___
 
 
 # `[ threefive ]` 
