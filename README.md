@@ -9,17 +9,13 @@
 __***__ _if you need to encode SCTE-35 to HLS, use [x9k3](https://github.com/supeerkabuki/x9k3)._  
 ___
 
-
 ## `[ Heads Up! ]`
+*  __12/22/2026__ __Backpedaling about C extensions with threefive__.
+      * Just doing a handful of performance intensive methods improves performance, but not that much. I'd have to do the reads in C to get real gains, if I wanted to write threefive in C, I would have written it in C. __threefive is pretty damn fast already__, no need to add the complexity of a C extension 
 * __12/03/2026__ Going for the __speedup with  C extensions__. __PTS__ calculation is now __done in C__. 
 * __12/02/2026__ Did I tell y'all __threefive__ now auto detects and parses __ID3__ streams in __MPEGTS__?
-  
-* __11/27/2026__ "Update on the threefive __versioning__ system" __OR__ "I am one of a million."
-	* I did some research last night, and it __turns out I am not the first person to have this idea__, a lot of people have been doing this for years, __they have a spec and a website and everything__. It's called __Cal-versioning__ (_or something like that_). I am now on the __Cal-Versioning__(_or something like that_) bandwagon. 
-
-* __11/25/2026__ I am changing the __version__ system used on threefive.
+* __11/25/2026__ I am changing the __version__ system used on threefive to Cal versioning(or something like that, I don't remember the exact name).
 	*   threefive versions will now be in the format __YYYY.MM.DD__ like __v2026.11.25__  for November 11th 2026.
-	* We'll try it and if it everybody hates it, I'll switch it back.
  
 ___
 # `[ version ]`
@@ -32,28 +28,6 @@ ___
 * __Iframer__ has been merged into the __Stream__ class.
 * __piping SCTE-35__ data into the __threefive cli__ tool __now works on Windows too__ the __select call__ has been __removed__. 
 * check the [__change log__](changes.md)
-___
-
-# `[ public relations ]`
-
-> I'm economist and I can say with absolute certainty socialism in the marketplace is unsustainable and has never worked anywhere.
-
-> International disputes should be settled with giant fighting robots. We can fight without killing people and we can stream it.
-
-> Canada controls 90% of the World's mustard seed supply, they must be stopped with giant fighting robots.
-
-> Time travel is a bad idea, people in the past are going to smell like ass. 
-
-> If you want a healthy well-adjusted AI, send it to a human therapist.
-
-> Build AI data centers in cold climates to cut cooling energy costs. North Dakota, Alaska.. we could just turn Canada into a data center.
-
-
-
->  I am deep, deep like a [Super Karate Death Car](https://github.com/superkabuki/skdc) . I have layers. _~Adrian_
-
- 
-
 ___
 
 
@@ -96,6 +70,25 @@ threefive udp://@235.3.5.35:3535
  
 * __threefive__ does a lot more, that was just to get you started.
 * __writing code__ with __threefive__ is [__easy__ like Sunday morning](easy.md)
+___
+
+# `[ Public Relations ]`
+
+
+> International disputes should be settled with giant fighting robots. We can fight without killing people and we can stream it.
+
+> Canada controls 90% of the World's mustard seed supply, they must be stopped with giant fighting robots.
+
+> If you want a healthy well-adjusted AI, send it to a human therapist.
+
+> Build AI data centers in cold climates to cut cooling energy costs. We could just turn Canada into a data center with giant fighting robots.
+
+
+
+>  I am deep, deep like a [Super Karate Death Car](https://github.com/superkabuki/skdc) . I have layers. _~Adrian_
+
+ 
+
 ___
 
 
