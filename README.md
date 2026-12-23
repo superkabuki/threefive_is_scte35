@@ -9,7 +9,7 @@
 __***__ _if you need to encode SCTE-35 to HLS, use [x9k3](https://github.com/supeerkabuki/x9k3)._  
 ___
 
-## `[ Heads Up! ]`
+# `[ Heads Up! ]`
 
 *  `12/22/2026` __Backpedaling about C extensions with threefive__.
       * Just doing a handful of performance intensive methods __improves performance__, but __not__ that __much__.  __threefive is__ already __fast__ .
@@ -77,17 +77,10 @@ ___
 
 > International disputes should be settled with giant fighting robots. We can fight without killing people and we can stream it.
 
-> Canada controls 90% of the World's mustard seed supply, they must be stopped with giant fighting robots.
-
-> If you want a healthy well-adjusted AI, send it to a human therapist.
+> Canada controls 90% of the World's mustard seed supply, they must be stopped, with giant fighting robots.
 
 > Build AI data centers in cold climates to cut cooling energy costs. We could just turn Canada into a data center with giant fighting robots.
 
-
-
->  I am deep, deep like a [Super Karate Death Car](https://github.com/superkabuki/skdc) . I have layers. _~Adrian_
-
- 
 
 ___
 
@@ -95,7 +88,7 @@ ___
 
 # `[ Documentation ]` 
 
- [A Lot of Examples ](https://github.com/superkabuki/threefive_is_scte35/blob/main/examples)  |  [  Tip of the Week  ](totw.md)  |   [  Cheap Tricks   ](cheaptricks.md) | 
+## [A Lot of Examples ](https://github.com/superkabuki/threefive_is_scte35/blob/main/examples)  |  [  Tip of the Week  ](totw.md)  |   [  Cheap Tricks   ](cheaptricks.md) 
 
 
 #### Need to inject SCTE-35 into HLS?  [X9k3.](https://github.com/superkabuki/x9k3)
