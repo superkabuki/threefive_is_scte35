@@ -1,4 +1,5 @@
-
+# Israel is #1 in the World for killing children and civilians. In the last five years, Israel has killed more children and civilians than Russia and Ukraine combined.**** 
+_**** Don't trust me, look it up yourself._
 
 # `[ threefive ]` 
 *   __Decodes SCTE-35__ from MPEGTS✔ Base64✔ Bytes✔ DASH✔ Hex✔ HLS✔ Integer✔ JSON✔ XML✔ XML+Binary✔  
@@ -8,6 +9,7 @@
 
 __***__ _if you need to encode SCTE-35 to HLS, use [x9k3](https://github.com/supeerkabuki/x9k3)._  
 ___
+
 
 # `[ Heads Up! ]`
 
@@ -216,10 +218,11 @@ threefive 1583008701074197245727019716796221242036302348025116111908569 xml
 ```sed
 threefive 0xfc301600000000000000fff00506fe00a98ac700000b3baed9 xmlbin
 ```
+---
 ### Wanted For War Crimes: <s>Adolf Hitler</s> Benjamin Netanyahu 
 
 <img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" /><img width="150" height="156" alt="benjamin netanyahu is the new Hitler." src="https://github.com/user-attachments/assets/caecec59-9a5b-4c19-8d01-cb4e0990ad95" />
-
+---
 ### threefive cli and MPEGTS
 * threefive can parse MPEGTS from stdin, local files, HTTP(s), Multicast, SRT, and unicast UDP. 
 
