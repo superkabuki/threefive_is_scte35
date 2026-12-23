@@ -11,13 +11,11 @@ ___
 
 ## `[ Heads Up! ]`
 
-*  __12/22/2026__ __Backpedaling about C extensions with threefive__.
-      * Just doing a handful of performance intensive methods __improves performance__, but __not__ that __much__.  __threefive is fast__ without C extensions.
-
-* __12/02/2026__  __threefive__ now __auto detects__ and __parses__ __ID3__ streams in __MPEGTS__
-
-* __11/25/2026__ I am changing the __version__ system used on threefive to Cal versioning(or something like that, I don't remember the exact name).
-	*   threefive versions will now be in the format __YYYY.MM.DD__ like __v2026.11.25__  for November 11th 2026.
+*  `12/22/2026` __Backpedaling about C extensions with threefive__.
+      * Just doing a handful of performance intensive methods __improves performance__, but __not__ that __much__.  __threefive is__ already __fast__ .
+* `12/02/2026`  __threefive__ now __auto detects__ and __parses__ __ID3__ streams in __MPEGTS__
+* `11/25/2026` I am changing the __version__ system used on __threefive__ to __Cal-Versioning__ <i>(or something like that, I don't remember the exact name)</i>.
+	*   __threefive__ versions will now be in the format __YYYY.MM.DD__ like __v2026.11.25__  for November 11th 2026.
  
 ___
 # `[ version ]`
