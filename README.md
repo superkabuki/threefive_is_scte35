@@ -76,11 +76,11 @@ ___
 # `[ Public Relations ]`
 
 
-> International disputes should be settled with giant fighting robots. We can fight without killing people and we can stream it.
+> International disputes should be settled with __giant fighting robots__. We can fight without killing people and we can __stream it__.
 
-> Canada controls 90% of the World's mustard seed supply, they must be stopped, with giant fighting robots.
+> Canada controls 90% of the World's __mustard__ seed supply, they must be stopped, with __giant fighting robots__  and __data centers__.
 
-> Build AI data centers in cold climates to cut cooling energy costs. We could just turn Canada into a data center with giant fighting robots.
+> Build AI __data centers__ in cold climates to cut cooling energy costs. We could just turn Canada into a data center with the __giant fighting robots__.
 
 
 ___
@@ -99,11 +99,11 @@ ___
 * [__quick start__](quickstart.md)
 
 * ___SCTE-35 on the command line___   
-	* [ __the threefive cli tool__](#-cli-) _If you work with SCTE-35, this is as cool as it gets._  
+	* [ __the threefive cli tool__](#-cli-) _If you work with SCTE-35, this is __as cool as it gets__._  
 
-* __the threefive library__ _cool code for the cool kids_.
+* __the threefive library__ _Get a lot of bang with just a few lines of code. Super clean and made to subclass_.
 	* [__Using the threefive library with SCTE-35__](#-using-the-library-) _decode SCTE-35 with less than ten lines of code_
-    * [__triggering on SCTE-36 data in MPEGTS streams__](#triggering-on-scte-35)
+    * [__triggering on SCTE-35 data in MPEGTS streams__](#triggering-on-scte-35) _you decoded the SCTE-35, now what?_
  
 * __other included tools__
     * [__scte35fix__](#scte35fix)  _ffmpeg changes scte-35 streams into bin data, scte35fix changes them back._
